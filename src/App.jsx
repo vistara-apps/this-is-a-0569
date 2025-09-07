@@ -1,7 +1,10 @@
 import React, { useState, useEffect } from 'react'
-import { Building2, Home, Settings, CreditCard, LogOut, Menu, X } from 'lucide-react'
+import { Building2, Home, Settings as SettingsIcon, CreditCard, LogOut, Menu, X } from 'lucide-react'
+import { Toaster } from 'react-hot-toast'
 import Dashboard from './components/Dashboard'
 import ProjectDetail from './components/ProjectDetail'
+import Settings from './components/Settings'
+import Billing from './components/Billing'
 import UserProvider from './contexts/UserContext'
 import './App.css'
 
@@ -13,7 +16,7 @@ function App() {
   const navigation = [
     { name: 'Dashboard', icon: Home, key: 'dashboard' },
     { name: 'Projects', icon: Building2, key: 'projects' },
-    { name: 'Settings', icon: Settings, key: 'settings' },
+    { name: 'Settings', icon: SettingsIcon, key: 'settings' },
     { name: 'Billing', icon: CreditCard, key: 'billing' },
   ]
 
@@ -37,9 +40,9 @@ function App() {
           />
         )
       case 'settings':
-        return <div className="p-6"><h1 className="text-2xl font-semibold">Settings</h1></div>
+        return <Settings />
       case 'billing':
-        return <div className="p-6"><h1 className="text-2xl font-semibold">Billing</h1></div>
+        return <Billing />
       default:
         return <Dashboard onProjectSelect={handleProjectSelect} />
     }
@@ -131,6 +134,31 @@ function App() {
           </main>
         </div>
       </div>
+      
+      {/* Toast Notifications */}
+      <Toaster
+        position="top-right"
+        toastOptions={{
+          duration: 4000,
+          style: {
+            background: '#1e293b',
+            color: '#f1f5f9',
+            border: '1px solid #334155',
+          },
+          success: {
+            iconTheme: {
+              primary: '#10b981',
+              secondary: '#f1f5f9',
+            },
+          },
+          error: {
+            iconTheme: {
+              primary: '#ef4444',
+              secondary: '#f1f5f9',
+            },
+          },
+        }}
+      />
     </UserProvider>
   )
 }
