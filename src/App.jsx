@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { Building2, Home, Settings, CreditCard, LogOut, Menu, X } from 'lucide-react'
+import { Building2, Home, Settings as SettingsIcon, CreditCard, LogOut, Menu, X } from 'lucide-react'
 import { Toaster } from 'react-hot-toast'
 import Dashboard from './components/Dashboard'
 import ProjectDetail from './components/ProjectDetail'
@@ -16,7 +16,7 @@ function App() {
   const navigation = [
     { name: 'Dashboard', icon: Home, key: 'dashboard' },
     { name: 'Projects', icon: Building2, key: 'projects' },
-    { name: 'Settings', icon: Settings, key: 'settings' },
+    { name: 'Settings', icon: SettingsIcon, key: 'settings' },
     { name: 'Billing', icon: CreditCard, key: 'billing' },
   ]
 

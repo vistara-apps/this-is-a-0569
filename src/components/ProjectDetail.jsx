@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { ArrowLeft, Download, Share2, Settings, Eye, Grid3X3, List, Zap, TrendingDown, Clock, AlertTriangle, CheckCircle } from 'lucide-react'
+import { ArrowLeft, Download, Share2, Settings, Eye, Grid, List, Zap, TrendingDown, Clock, AlertTriangle, CheckCircle } from 'lucide-react'
 import LayoutViewer from './LayoutViewer'
 import AIOptimizationEngine from './AIOptimizationEngine'
 
@@ -85,7 +85,7 @@ const ProjectDetail = ({ project, onBack }) => {
 
   const tabs = [
     { id: 'overview', name: 'Overview', icon: Eye },
-    { id: 'layout', name: 'Layout Viewer', icon: Grid3X3 },
+    { id: 'layout', name: 'Layout Viewer', icon: Grid },
     { id: 'sequence', name: 'Construction Sequence', icon: List },
     { id: 'compliance', name: 'Code Compliance', icon: CheckCircle }
   ]

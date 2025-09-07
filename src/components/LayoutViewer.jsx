@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Eye, Grid3X3, RotateCcw, ZoomIn, ZoomOut, Maximize2, Download } from 'lucide-react'
+import { Eye, Grid, RotateCcw, ZoomIn, ZoomOut, Maximize2, Download } from 'lucide-react'
 
 const LayoutViewer = ({ project, viewMode, setViewMode, optimizationResults }) => {
   const [selectedLayer, setSelectedLayer] = useState('all')
@@ -14,7 +14,7 @@ const LayoutViewer = ({ project, viewMode, setViewMode, optimizationResults }) =
   ]
 
   const viewModes = [
-    { id: '2d', name: '2D View', icon: Grid3X3 },
+    { id: '2d', name: '2D View', icon: Grid },
     { id: '3d', name: '3D View', icon: Eye }
   ]
 
